@@ -6,7 +6,6 @@ description = "Jump consistent hashing for mapping keys to buckets, distributed 
 keywords = ["consistent-hashing", "hash", "sharding", "load-balancing", "jump-hash"]
 readme = "README.md"
 license = "ISC"
-homepage = "https://github.com/jedisct1/rust-jumphash"
 repository = "https://github.com/jedisct1/rust-jumphash"
 categories = ["algorithms", "concurrency"]
 edition = "2018"
