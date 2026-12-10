@@ -1,6 +1,6 @@
 [package]
 name = "jumphash"
-version = "0.1.9"
+version = "0.1.10"
 authors = ["Frank Denis <github@pureftpd.org>"]
 description = "Jump consistent hashing for mapping keys to buckets, distributed sharding, and load balancing"
 keywords = ["consistent-hashing", "hash", "sharding", "load-balancing", "jump-hash"]
