@@ -9,6 +9,7 @@ license = "ISC"
 repository = "https://github.com/jedisct1/rust-jumphash"
 categories = ["algorithms", "concurrency"]
 edition = "2018"
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [badges]
 travis-ci = { repository = "jedisct1/rust-jumphash" }
